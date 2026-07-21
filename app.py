@@ -4,9 +4,9 @@ import pandas as pd
 import joblib
 
 #Q2. (Loading Model and Preprocessing Objects)
-model = joblib.load("model/LR_model.pkl")
-scaler = joblib.load("model/scaler.pkl")
-encoded_columns = joblib.load("model/columns.pkl")
+model = joblib.load("Model/LR_model.pkl")
+scaler = joblib.load("Model/scaler.pkl")
+encoded_columns = joblib.load("Model/columns.pkl")
 
 #Q3. (Page Configuration)
 st.set_page_config(
